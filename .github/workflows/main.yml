@@ -15,4 +15,4 @@ jobs:
       uses: actions/checkout@v3
 
     - name: Сборка Docker-образа
-      run: docker build -t my-library-app ./library-docker
+      run: docker build -t my-library-app ./library
