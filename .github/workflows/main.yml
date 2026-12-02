@@ -1,0 +1,25 @@
+name: Проверка проекта
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Получение кода
+      uses: actions/checkout@v3
+
+    - name: Проверка структуры файлов
+      run: |
+        echo "Проверяем наличие файлов..."
+        test -f index.html && echo "index.html найден"
+        test -f app.js && echo "app.js найден"
+        test -f Dockerfile && echo "Dockerfile найден"
+
+    - name: Сборка Docker-образа
+      run: docker build -t my-library-app .
