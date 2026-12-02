@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Домашняя библиотека — Детская литература</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Домашняя библиотека</h1>
+      <p>Коллекция «Детская литература». Контрольная работа № 5, вариант 5</p>
+    </header>
+
+    <section class="panel">
+      <h2>Поиск книг в Open Library</h2>
+      <div class="search">
+        <input id="search" type="text" placeholder="Введите название или автора">
+        <button id="search-button" type="button" class="button-primary">Найти</button>
+        <button id="reset-button" type="button" class="button-secondary">Показать популярные</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Книги</h2>
+      <p class="stats">Найдено книг: <strong id="count">0</strong></p>
+      <ul id="book-list" class="book-list"></ul>
+      <p id="empty" class="empty" hidden>Книги не найдены</p>
+    </section>
+  </main>
+</body>
+</html>
